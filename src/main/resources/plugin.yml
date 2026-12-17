@@ -1,0 +1,109 @@
+name: LemonCommand
+version: 1.0.0-SNAPSHOT
+main: com.lemon.command.LemonCommandPlugin
+api-version: '1.21'
+author: LemonDev
+description: Lemon Command plugin with 3-button horizontal rows, reload command, countdown titles, small caps, RGB & RGB gradient creator.
+
+commands:
+  set:
+    description: Admin command to set any configured zone
+    usage: /set <zone>
+    permission: lemoncommand.admin
+  setafk:
+    description: Set AFK zone
+    usage: /setafk
+    permission: lemoncommand.admin
+  setcasino:
+    description: Set Casino zone
+    usage: /setcasino
+    permission: lemoncommand.admin
+  setcrate:
+    description: Set Crate zone
+    usage: /setcrate
+    permission: lemoncommand.admin
+  setpvpmine:
+    description: Set PvP Mine zone
+    usage: /setpvpmine
+    permission: lemoncommand.admin
+  setvipboss:
+    description: Set VIP Boss zone
+    usage: /setvipboss
+    permission: lemoncommand.admin
+  setboss:
+    description: Set Boss zone
+    usage: /setboss
+    permission: lemoncommand.admin
+  setultraboss:
+    description: Set Ultra Boss zone
+    usage: /setultraboss
+    permission: lemoncommand.admin
+  setinfinityboss:
+    description: Set Infinity Boss zone
+    usage: /setinfinityboss
+    permission: lemoncommand.admin
+  setdragon:
+    description: Set Dragon zone
+    usage: /setdragon
+    permission: lemoncommand.admin
+  afk:
+    description: Teleport to AFK zone with countdown title
+    usage: /afk
+    permission: lemoncommand.use
+  casino:
+    description: Teleport to Casino zone with countdown title
+    usage: /casino
+    permission: lemoncommand.use
+  crate:
+    description: Teleport to Crate zone with countdown title
+    usage: /crate
+    permission: lemoncommand.use
+  pvpmine:
+    description: Teleport to PvP Mine zone with countdown title
+    usage: /pvpmine
+    permission: lemoncommand.use
+  vipboss:
+    description: Teleport to VIP Boss zone with countdown title
+    usage: /vipboss
+    permission: lemoncommand.use
+  boss:
+    description: Teleport to Boss zone with countdown title
+    usage: /boss
+    permission: lemoncommand.use
+  ultraboss:
+    description: Teleport to Ultra Boss zone with countdown title
+    usage: /ultraboss
+    permission: lemoncommand.use
+  infinityboss:
+    description: Teleport to Infinity Boss zone with countdown title
+    usage: /infinityboss
+    permission: lemoncommand.use
+  dragon:
+    description: Teleport to Dragon zone with countdown title
+    usage: /dragon
+    permission: lemoncommand.use
+  reload:
+    description: Reload LemonCommand configuration and commands
+    usage: /reload
+    permission: lemoncommand.admin
+  lemoncommand:
+    description: Open Lemon Command GUI or reload config
+    usage: /lemoncommand [reload]
+    aliases: [lc, lcg]
+    permission: lemoncommand.use
+  rgb:
+    description: RGB / RGB Gradient Creator with Small Caps
+    usage: /rgb <#RRGGBB> [#RRGGBB] <text...>
+    permission: lemoncommand.use
+  smallcaps:
+    description: Convert text to Small Caps
+    usage: /smallcaps <text...>
+    permission: lemoncommand.use
+
+permissions:
+  lemoncommand.use:
+    description: Allows players to use warps, GUI, RGB gradient, and small caps
+    default: true
+  lemoncommand.admin:
+    description: Allows admins to set zones, add custom commands in config, and reload
+    default: op
