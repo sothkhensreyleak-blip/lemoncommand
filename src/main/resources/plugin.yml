@@ -46,6 +46,10 @@ commands:
     description: Set Dragon zone
     usage: /setdragon
     permission: lemoncommand.admin
+  setkabmob:
+    description: Set KabMob zone
+    usage: /setkabmob
+    permission: lemoncommand.admin
   afk:
     description: Teleport to AFK zone
     usage: /afk
@@ -82,6 +86,10 @@ commands:
     description: Teleport to Dragon zone
     usage: /dragon
     permission: lemoncommand.dragon
+  kabmob:
+    description: Teleport to KabMob zone
+    usage: /kabmob
+    permission: lemoncommand.use
   reload:
     description: Reload LemonCommand configuration
     usage: /reload
