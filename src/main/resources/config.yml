@@ -1,0 +1,170 @@
+# LemonCommand Configuration (English Only)
+# Every button in GUI is a single item (1 slot per item), arranged cleanly in rows.
+# You can customize item material, name, lore, colors, row/slot position, and messages freely.
+
+gui:
+  title: "&#FFD700&lʟᴇᴍᴏɴ ᴄᴏᴍᴍᴀɴᴅ"
+  # Rows count (1 to 6 rows -> 9 to 54 slots). Each row holds up to 9 single items.
+  rows: 3
+  # Optional filler item between/around buttons (set material: AIR to leave empty)
+  filler:
+    enabled: false
+    material: GRAY_STAINED_GLASS_PANE
+    name: "&8 "
+
+teleport-countdown:
+  seconds: 3
+  title: "&l{gradient_start:#FFE066:#FF5555:ᴡᴀʀᴘɪɴɢ ɪɴ {seconds}ꜱ}"
+  subtitle: "&l{gradient_start:#55FFFF:#FF88FF:ɢᴏ ᴛᴏ {zone}}"
+
+# Single-item GUI entries & zone commands.
+# Customize `material`, `name`, `lore`, `row` (1..6), `slot` (0..8), `start-color`, `end-color`, and `subtitle`.
+commands:
+  afk:
+    display: "AFK"
+    name: "&l{gradient_start:#55FF55:#00AA55:ᴀꜰᴋ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴀꜰᴋ"
+      - "&8/ᴀꜰᴋ"
+    warp-command: "afk"
+    set-command: "setafk"
+    material: LIME_CONCRETE
+    row: 1
+    slot: 0
+    start-color: "#55FF55"
+    end-color: "#00AA55"
+    subtitle: "ɢᴏ ᴛᴏ ᴀꜰᴋ"
+  casino:
+    display: "CASINO"
+    name: "&l{gradient_start:#FFE066:#FF9900:ᴄᴀꜱɪɴᴏ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴄᴀꜱɪɴᴏ"
+      - "&8/ᴄᴀꜱɪɴᴏ"
+    warp-command: "casino"
+    set-command: "setcasino"
+    material: GOLD_INGOT
+    row: 1
+    slot: 1
+    start-color: "#FFE066"
+    end-color: "#FF9900"
+    subtitle: "ɢᴏ ᴛᴏ ᴄᴀꜱɪɴᴏ"
+  crate:
+    display: "CRATE"
+    name: "&l{gradient_start:#FFCC55:#DD7700:ᴄʀᴀᴛᴇ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴄʀᴀᴛᴇ"
+      - "&8/ᴄʀᴀᴛᴇ"
+    warp-command: "crate"
+    set-command: "setcrate"
+    material: CHEST
+    row: 1
+    slot: 2
+    start-color: "#FFCC55"
+    end-color: "#DD7700"
+    subtitle: "ɢᴏ ᴛᴏ ᴄʀᴀᴛᴇ"
+  pvpmine:
+    display: "PVP MINE"
+    name: "&l{gradient_start:#FF5555:#AA0000:ᴘᴠᴘ ᴍɪɴᴇ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴘᴠᴘ ᴍɪɴᴇ"
+      - "&8/ᴘᴠᴘᴍɪɴᴇ"
+    warp-command: "pvpmine"
+    set-command: "setpvpmine"
+    material: DIAMOND_PICKAXE
+    row: 1
+    slot: 3
+    start-color: "#FF5555"
+    end-color: "#AA0000"
+    subtitle: "ɢᴏ ᴛᴏ ᴘᴠᴘ ᴍɪɴᴇ"
+  vipboss:
+    display: "VIP BOSS"
+    name: "&l{gradient_start:#FFAA00:#FF44AA:ᴠɪᴘ ʙᴏꜱꜱ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴠɪᴘ ʙᴏꜱꜱ"
+      - "&8/ᴠɪᴘʙᴏꜱꜱ"
+    warp-command: "vipboss"
+    set-command: "setvipboss"
+    material: NETHER_STAR
+    row: 1
+    slot: 4
+    start-color: "#FFAA00"
+    end-color: "#FF44AA"
+    subtitle: "ɢᴏ ᴛᴏ ᴠɪᴘ ʙᴏꜱꜱ"
+  boss:
+    display: "BOSS"
+    name: "&l{gradient_start:#FF6666:#880000:ʙᴏꜱꜱ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ʙᴏꜱꜱ"
+      - "&8/ʙᴏꜱꜱ"
+    warp-command: "boss"
+    set-command: "setboss"
+    material: WITHER_SKELETON_SKULL
+    row: 1
+    slot: 5
+    start-color: "#FF6666"
+    end-color: "#880000"
+    subtitle: "ɢᴏ ᴛᴏ ʙᴏꜱꜱ"
+  ultraboss:
+    display: "ULTRA BOSS"
+    name: "&l{gradient_start:#55FFFF:#0066FF:ᴜʟᴛʀᴀ ʙᴏꜱꜱ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴜʟᴛʀᴀ ʙᴏꜱꜱ"
+      - "&8/ᴜʟᴛʀᴀʙᴏꜱꜱ"
+    warp-command: "ultraboss"
+    set-command: "setultraboss"
+    material: BEACON
+    row: 1
+    slot: 6
+    start-color: "#55FFFF"
+    end-color: "#0066FF"
+    subtitle: "ɢᴏ ᴛᴏ ᴜʟᴛʀᴀ ʙᴏꜱꜱ"
+  infinityboss:
+    display: "INFINITY BOSS"
+    name: "&l{gradient_start:#FF66FF:#6633FF:ɪɴꜰɪɴɪᴛʏ ʙᴏꜱꜱ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ɪɴꜰɪɴɪᴛʏ ʙᴏꜱꜱ"
+      - "&8/ɪɴꜰɪɴɪᴛʏʙᴏꜱꜱ"
+    warp-command: "infinityboss"
+    set-command: "setinfinityboss"
+    material: END_CRYSTAL
+    row: 1
+    slot: 7
+    start-color: "#FF66FF"
+    end-color: "#6633FF"
+    subtitle: "ɢᴏ ᴛᴏ ɪɴꜰɪɴɪᴛʏ ʙᴏꜱꜱ"
+  dragon:
+    display: "DRAGON"
+    name: "&l{gradient_start:#CC66FF:#5500AA:ᴅʀᴀɢᴏɴ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ᴛᴏ ᴅʀᴀɢᴏɴ"
+      - "&8/ᴅʀᴀɢᴏɴ"
+    warp-command: "dragon"
+    set-command: "setdragon"
+    material: DRAGON_HEAD
+    row: 1
+    slot: 8
+    start-color: "#CC66FF"
+    end-color: "#5500AA"
+    subtitle: "ɢᴏ ᴛᴏ ᴅʀᴀɢᴏɴ"
+
+reload-button:
+  enabled: true
+  name: "&l{gradient_start:#FFAA55:#FF5500:ʀᴇʟᴏᴀᴅ}"
+  lore:
+    - "&7ᴄʟɪᴄᴋ ᴛᴏ ʀᴇʟᴏᴀᴅ ᴄᴏɴꜰɪɢ"
+    - "&8/ʀᴇʟᴏᴀᴅ"
+  material: REDSTONE_TORCH
+  row: 2
+  slot: 0
+
+messages:
+  prefix: "&#FFD700&lʟᴇᴍᴏɴ ᴄᴏᴍᴍᴀɴᴅ &8» &r"
+  no-permission: "&cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  player-only: "&cᴏɴꜱᴏʟᴇ ᴄᴀɴɴᴏᴛ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  zone-not-set: "&cᴢᴏɴᴇ &#FF5555{zone} &cɪꜱ ɴᴏᴛ ꜱᴇᴛ ʏᴇᴛ."
+  zone-set: "&aꜱᴇᴛ ᴢᴏɴᴇ &#55FF55{zone} &aꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ."
+  teleported: "&fᴛᴇʟᴇᴘᴏʀᴛᴇᴅ ᴛᴏ &#FFD700{zone}&f."
+  countdown-started: "&eᴡᴀʀᴘɪɴɢ ᴛᴏ &#55FFFF{zone} &eɪɴ &#FFD700{seconds}ꜱ&e..."
+  reloaded: "&aʀᴇʟᴏᴀᴅᴇᴅ ᴄᴏɴꜰɪɢ.ʏᴍʟ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ."
+
+zones: {}
