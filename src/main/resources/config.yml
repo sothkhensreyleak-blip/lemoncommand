@@ -1,0 +1,152 @@
+gui:
+  title: "&#FFD700&lʟᴇᴍᴏɴ ᴄᴏᴍᴍᴀɴᴅ"
+  rows: 3
+  filler:
+    enabled: false
+    material: GRAY_STAINED_GLASS_PANE
+    name: "&8 "
+
+teleport-countdown:
+  seconds: 3
+  title: "&l{gradient_start:#FFE066:#FF5555:ᴡᴀʀᴘɪɴɢ ɪɴ {seconds}ꜱ}"
+  subtitle: "&l{gradient_start:#55FFFF:#FF88FF:{zone}}"
+
+commands:
+  afk:
+    display: "AFK"
+    name: "&l{gradient_start:#55FF55:#00AA55:ᴀꜰᴋ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴀꜰᴋ"
+    warp-command: "afk"
+    set-command: "setafk"
+    permission: "lemoncommand.use"
+    material: LIME_CONCRETE
+    row: 1
+    start-color: "#55FF55"
+    end-color: "#00AA55"
+    subtitle: "ɢᴏ ᴛᴏ ᴀꜰᴋ"
+  casino:
+    display: "CASINO"
+    name: "&l{gradient_start:#FFE066:#FF9900:ᴄᴀꜱɪɴᴏ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴄᴀꜱɪɴᴏ"
+    warp-command: "casino"
+    set-command: "setcasino"
+    permission: "lemoncommand.use"
+    material: GOLD_INGOT
+    row: 1
+    start-color: "#FFE066"
+    end-color: "#FF9900"
+    subtitle: "ɢᴏ ᴛᴏ ᴄᴀꜱɪɴᴏ"
+  crate:
+    display: "CRATE"
+    name: "&l{gradient_start:#FFCC55:#DD7700:ᴄʀᴀᴛᴇ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴄʀᴀᴛᴇ"
+    warp-command: "crate"
+    set-command: "setcrate"
+    permission: "lemoncommand.use"
+    material: CHEST
+    row: 1
+    start-color: "#FFCC55"
+    end-color: "#DD7700"
+    subtitle: "ɢᴏ ᴛᴏ ᴄʀᴀᴛᴇ"
+  pvpmine:
+    display: "PVP MINE"
+    name: "&l{gradient_start:#FF5555:#AA0000:ᴘᴠᴘ ᴍɪɴᴇ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴘᴠᴘᴍɪɴᴇ"
+    warp-command: "pvpmine"
+    set-command: "setpvpmine"
+    permission: "lemoncommand.use"
+    material: DIAMOND_PICKAXE
+    row: 1
+    start-color: "#FF5555"
+    end-color: "#AA0000"
+    subtitle: "ɢᴏ ᴛᴏ ᴘᴠᴘ ᴍɪɴᴇ"
+  vip:
+    display: "VIP"
+    name: "&l{gradient_start:#FFAA00:#FF5500:ᴠɪᴘ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴠɪᴘ"
+    warp-command: "vip"
+    set-command: "setvip"
+    permission: "lemoncommand.vip"
+    material: NETHER_STAR
+    row: 2
+    start-color: "#FFAA00"
+    end-color: "#FF5500"
+    subtitle: "ɢᴏ ᴛᴏ ᴠɪᴘ"
+  epic:
+    display: "EPIC"
+    name: "&l{gradient_start:#FF55FF:#AA00FF:ᴇᴘɪᴄ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴇᴘɪᴄ"
+    warp-command: "epic"
+    set-command: "setepic"
+    permission: "lemoncommand.epic"
+    material: AMETHYST_SHARD
+    row: 2
+    start-color: "#FF55FF"
+    end-color: "#AA00FF"
+    subtitle: "ɢᴏ ᴛᴏ ᴇᴘɪᴄ"
+  ultra:
+    display: "ULTRA"
+    name: "&l{gradient_start:#55FFFF:#0066FF:ᴜʟᴛʀᴀ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴜʟᴛʀᴀ"
+    warp-command: "ultra"
+    set-command: "setultra"
+    permission: "lemoncommand.ultra"
+    material: BEACON
+    row: 2
+    start-color: "#55FFFF"
+    end-color: "#0066FF"
+    subtitle: "ɢᴏ ᴛᴏ ᴜʟᴛʀᴀ"
+  infinity:
+    display: "INFINITY"
+    name: "&l{gradient_start:#FF66FF:#6633FF:ɪɴꜰɪɴɪᴛʏ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ɪɴꜰɪɴɪᴛʏ"
+    warp-command: "infinity"
+    set-command: "setinfinity"
+    permission: "lemoncommand.infinity"
+    material: END_CRYSTAL
+    row: 2
+    start-color: "#FF66FF"
+    end-color: "#6633FF"
+    subtitle: "ɢᴏ ᴛᴏ ɪɴꜰɪɴɪᴛʏ"
+  dragon:
+    display: "DRAGON"
+    name: "&l{gradient_start:#CC66FF:#5500AA:ᴅʀᴀɢᴏɴ}"
+    lore:
+      - "&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+      - "&8/ᴅʀᴀɢᴏɴ"
+    warp-command: "dragon"
+    set-command: "setdragon"
+    permission: "lemoncommand.dragon"
+    material: DRAGON_HEAD
+    row: 2
+    start-color: "#CC66FF"
+    end-color: "#5500AA"
+    subtitle: "ɢᴏ ᴛᴏ ᴅʀᴀɢᴏɴ"
+
+messages:
+  prefix: "&#FFD700&lʟᴇᴍᴏɴ ᴄᴏᴍᴍᴀɴᴅ &8» &r"
+  no-permission: "&cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  player-only: "&cᴄᴏɴꜱᴏʟᴇ ᴄᴀɴɴᴏᴛ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  zone-not-set: "&cᴢᴏɴᴇ &#FF5555{zone} &cɪꜱ ɴᴏᴛ ꜱᴇᴛ ʏᴇᴛ."
+  zone-set: "&aꜱᴇᴛ ᴢᴏɴᴇ &#55FF55{zone} &aꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ."
+  teleported: "&fᴛᴇʟᴇᴘᴏʀᴛᴇᴅ ᴛᴏ &#FFD700{zone}&f."
+  countdown-started: "&eᴡᴀʀᴘɪɴɢ ᴛᴏ &#55FFFF{zone} &eɪɴ &#FFD700{seconds}ꜱ&e..."
+  reloaded: "&aʀᴇʟᴏᴀᴅᴇᴅ ᴄᴏɴꜰɪɢ.ʏᴍʟ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ."
+
+zones: {}
